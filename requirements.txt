@@ -1,0 +1,7 @@
+Pandas
+Seaborn
+Matplotlib
+Scikit-learn
+Logistic Regression
+XGBoost
+Jupyter
